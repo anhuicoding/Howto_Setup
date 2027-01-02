@@ -61,6 +61,10 @@ You need **WSL (Windows Subsystem for Linux)** when you are on Windows but need 
         - The command wsl -l -v (short for wsl --list --verbose) lists all Windows Subsystem for Linux (WSL) distributions installed on your Windows machine, along with their current running state and WSL version.
     - lsb_release -a (in WSL)
         - check the ubuntu version
+6. install compiler package and cmake
+    - sudo apt install -y build-essential
+    - sudo apt install -y cmake ninja-build
+        - note: plus Ninja if you want faster builds
 
 ---
 
