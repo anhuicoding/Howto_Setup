@@ -77,6 +77,9 @@ Set the name and email Git attaches to commits (use your GitHub noreply address 
 
 ```bash
 git config --global user.name "Your Name"
+# use github no reply email
+# <ID>+<username>@users.noreply.github.com
+# e.g., 12345678+octocat@users.noreply.github.com 
 git config --global user.email "you@example.com"
 git config --global init.defaultBranch main
 
